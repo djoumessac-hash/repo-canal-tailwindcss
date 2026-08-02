@@ -1,1 +1,1 @@
-# projet 4: finaliser avec taiwind
+# projet 4: finaliser avec tailwindcss
